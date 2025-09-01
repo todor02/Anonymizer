@@ -1,0 +1,29 @@
+{
+  "credit_card": {
+    "pattern": "\\b(?:\\d{4}[-\\s]?){3}\\d{4}\\b",
+    "replacement": "[CARD_REDACTED]",
+    "description": "Credit card numbers",
+    "enabled": true
+  },
+  "phone": {
+    "pattern": "(\\+?1[-.\\s]?)?(\\(?\\d{3}\\)?[-.\\s]?\\d{3}[-.\\s]?\\d{4}|\\d{3}[-.\\s]?\\d{3}[-.\\s]?\\d{4})",
+    "replacement": "[PHONE_REDACTED]",
+    "enabled": true,
+    "description": "Phone numbers (US format)",
+    "type": "regex"
+  },
+  "email": {
+    "pattern": "\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Z|a-z]{2,}\\b",
+    "replacement": "[EMAIL_REDACTED]",
+    "enabled": true,
+    "description": "Email addresses",
+    "type": "regex"
+  },
+  "ssn": {
+    "pattern": "\\b\\d{3}[-.]?\\d{2}[-.]?\\d{4}\\b",
+    "replacement": "[SSN_REDACTED]",
+    "enabled": true,
+    "description": "Social Security Numbers",
+    "type": "regex"
+  }
+}

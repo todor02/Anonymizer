@@ -1,0 +1,2 @@
+this json is only an example:
+config.json

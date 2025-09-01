@@ -1,0 +1,236 @@
+[
+  {
+    "rule": "credit_card",
+    "original": "1234 5678 9012 3456",
+    "replacement": "[CARD_REDACTED]",
+    "position": [
+      307,
+      326
+    ]
+  },
+  {
+    "rule": "phone",
+    "original": "(555) 123-4567",
+    "replacement": "[PHONE_REDACTED]",
+    "position": [
+      119,
+      133
+    ]
+  },
+  {
+    "rule": "phone",
+    "original": "555-987-6543",
+    "replacement": "[PHONE_REDACTED]",
+    "position": [
+      145,
+      157
+    ]
+  },
+  {
+    "rule": "phone",
+    "original": "(312) 555-0123",
+    "replacement": "[PHONE_REDACTED]",
+    "position": [
+      497,
+      511
+    ]
+  },
+  {
+    "rule": "phone",
+    "original": "555.444.7890",
+    "replacement": "[PHONE_REDACTED]",
+    "position": [
+      546,
+      558
+    ]
+  },
+  {
+    "rule": "phone",
+    "original": "+1-555-246-8135",
+    "replacement": "[PHONE_REDACTED]",
+    "position": [
+      602,
+      617
+    ]
+  },
+  {
+    "rule": "email",
+    "original": "john.smith@company.com",
+    "replacement": "[EMAIL_REDACTED]",
+    "position": [
+      89,
+      111
+    ]
+  },
+  {
+    "rule": "email",
+    "original": "jane.doe@email.com",
+    "replacement": "[EMAIL_REDACTED]",
+    "position": [
+      481,
+      499
+    ]
+  },
+  {
+    "rule": "email",
+    "original": "bob@company.net",
+    "replacement": "[EMAIL_REDACTED]",
+    "position": [
+      535,
+      550
+    ]
+  },
+  {
+    "rule": "email",
+    "original": "sarah.wilson@domain.org",
+    "replacement": "[EMAIL_REDACTED]",
+    "position": [
+      587,
+      610
+    ]
+  },
+  {
+    "rule": "email",
+    "original": "test@test.com",
+    "replacement": "[EMAIL_REDACTED]",
+    "position": [
+      829,
+      842
+    ]
+  },
+  {
+    "rule": "ssn",
+    "original": "123-45-6789",
+    "replacement": "[SSN_REDACTED]",
+    "position": [
+      282,
+      293
+    ]
+  },
+  {
+    "rule": "ssn",
+    "original": "987654321",
+    "replacement": "[SSN_REDACTED]",
+    "position": [
+      337,
+      346
+    ]
+  },
+  {
+    "rule": "ssn",
+    "original": "10001-1234",
+    "replacement": "[SSN_REDACTED]",
+    "position": [
+      791,
+      801
+    ]
+  },
+  {
+    "rule": "address",
+    "original": "123 Main Street",
+    "replacement": "[ADDRESS_REDACTED]",
+    "position": [
+      180,
+      195
+    ]
+  },
+  {
+    "rule": "address",
+    "original": "12345\n456 Oak Avenue",
+    "replacement": "[ADDRESS_REDACTED]",
+    "position": [
+      209,
+      229
+    ]
+  },
+  {
+    "rule": "address",
+    "original": "789 Pine Road",
+    "replacement": "[ADDRESS_REDACTED]",
+    "position": [
+      877,
+      890
+    ]
+  },
+  {
+    "rule": "address",
+    "original": "321 Elm Drive",
+    "replacement": "[ADDRESS_REDACTED]",
+    "position": [
+      892,
+      905
+    ]
+  },
+  {
+    "rule": "zip_code",
+    "original": "62701",
+    "replacement": "[ZIP_REDACTED]",
+    "position": [
+      248,
+      253
+    ]
+  },
+  {
+    "rule": "zip_code",
+    "original": "90210",
+    "replacement": "[ZIP_REDACTED]",
+    "position": [
+      793,
+      798
+    ]
+  },
+  {
+    "rule": "ip_address",
+    "original": "192.168.1.100",
+    "replacement": "[IP_REDACTED]",
+    "position": [
+      401,
+      414
+    ]
+  },
+  {
+    "rule": "ip_address",
+    "original": "10.0.0.1",
+    "replacement": "[IP_REDACTED]",
+    "position": [
+      426,
+      434
+    ]
+  },
+  {
+    "rule": "person_name",
+    "original": "John Smith",
+    "replacement": "[NAME_REDACTED]",
+    "position": [
+      71,
+      81
+    ]
+  },
+  {
+    "rule": "person_name",
+    "original": "Jane Doe",
+    "replacement": "[NAME_REDACTED]",
+    "position": [
+      488,
+      496
+    ]
+  },
+  {
+    "rule": "person_name",
+    "original": "Bob Johnson",
+    "replacement": "[NAME_REDACTED]",
+    "position": [
+      537,
+      548
+    ]
+  },
+  {
+    "rule": "person_name",
+    "original": "Sarah Wilson",
+    "replacement": "[NAME_REDACTED]",
+    "position": [
+      589,
+      601
+    ]
+  }
+]

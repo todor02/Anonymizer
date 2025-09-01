@@ -1,0 +1,254 @@
+[
+  {
+    "rule": "credit_card",
+    "original": "1234567890123456",
+    "replacement": "[CARD_REDACTED]",
+    "position": [
+      611,
+      627
+    ]
+  },
+  {
+    "rule": "credit_card",
+    "original": "4532 1234 5678 9012",
+    "replacement": "[CARD_REDACTED]",
+    "position": [
+      641,
+      660
+    ]
+  },
+  {
+    "rule": "phone",
+    "original": "(555) 789-1234",
+    "replacement": "[PHONE_REDACTED]",
+    "position": [
+      153,
+      167
+    ]
+  },
+  {
+    "rule": "phone",
+    "original": "555.321.9876",
+    "replacement": "[PHONE_REDACTED]",
+    "position": [
+      187,
+      199
+    ]
+  },
+  {
+    "rule": "phone",
+    "original": "(555) 444-5555",
+    "replacement": "[PHONE_REDACTED]",
+    "position": [
+      234,
+      248
+    ]
+  },
+  {
+    "rule": "phone",
+    "original": "(555) 123-7890",
+    "replacement": "[PHONE_REDACTED]",
+    "position": [
+      744,
+      758
+    ]
+  },
+  {
+    "rule": "phone",
+    "original": "555-987-6543",
+    "replacement": "[PHONE_REDACTED]",
+    "position": [
+      806,
+      818
+    ]
+  },
+  {
+    "rule": "phone",
+    "original": "(555) 456-1234",
+    "replacement": "[PHONE_REDACTED]",
+    "position": [
+      868,
+      882
+    ]
+  },
+  {
+    "rule": "email",
+    "original": "sarah.johnson@techcorp.com",
+    "replacement": "[EMAIL_REDACTED]",
+    "position": [
+      119,
+      145
+    ]
+  },
+  {
+    "rule": "email",
+    "original": "jennifer.davis@techcorp.com",
+    "replacement": "[EMAIL_REDACTED]",
+    "position": [
+      721,
+      748
+    ]
+  },
+  {
+    "rule": "email",
+    "original": "mark.thompson@techcorp.com",
+    "replacement": "[EMAIL_REDACTED]",
+    "position": [
+      786,
+      812
+    ]
+  },
+  {
+    "rule": "email",
+    "original": "lisa.rodriguez@techcorp.com",
+    "replacement": "[EMAIL_REDACTED]",
+    "position": [
+      851,
+      878
+    ]
+  },
+  {
+    "rule": "ssn",
+    "original": "97201-1234",
+    "replacement": "[SSN_REDACTED]",
+    "position": [
+      363,
+      373
+    ]
+  },
+  {
+    "rule": "ssn",
+    "original": "987-65-4321",
+    "replacement": "[SSN_REDACTED]",
+    "position": [
+      471,
+      482
+    ]
+  },
+  {
+    "rule": "salary",
+    "original": "$85,000 annually",
+    "replacement": "[SALARY_REDACTED]",
+    "position": [
+      669,
+      685
+    ]
+  },
+  {
+    "rule": "address",
+    "original": "456 Oak Drive",
+    "replacement": "[ADDRESS_REDACTED]",
+    "position": [
+      282,
+      295
+    ]
+  },
+  {
+    "rule": "address",
+    "original": "789 Pine Street",
+    "replacement": "[ADDRESS_REDACTED]",
+    "position": [
+      333,
+      348
+    ]
+  },
+  {
+    "rule": "address",
+    "original": "321 Elm Avenue",
+    "replacement": "[ADDRESS_REDACTED]",
+    "position": [
+      395,
+      409
+    ]
+  },
+  {
+    "rule": "zip_code",
+    "original": "98101",
+    "replacement": "[ZIP_REDACTED]",
+    "position": [
+      314,
+      319
+    ]
+  },
+  {
+    "rule": "zip_code",
+    "original": "99201",
+    "replacement": "[ZIP_REDACTED]",
+    "position": [
+      435,
+      440
+    ]
+  },
+  {
+    "rule": "ip_address",
+    "original": "192.168.100.50",
+    "replacement": "[IP_REDACTED]",
+    "position": [
+      935,
+      949
+    ]
+  },
+  {
+    "rule": "ip_address",
+    "original": "10.0.1.100",
+    "replacement": "[IP_REDACTED]",
+    "position": [
+      958,
+      968
+    ]
+  },
+  {
+    "rule": "person_name",
+    "original": "MICHAEL ANDERSON",
+    "replacement": "[NAME_REDACTED]",
+    "position": [
+      29,
+      46
+    ]
+  },
+  {
+    "rule": "person_name",
+    "original": "Sarah Johnson",
+    "replacement": "[NAME_REDACTED]",
+    "position": [
+      98,
+      111
+    ]
+  },
+  {
+    "rule": "person_name",
+    "original": "Robert Smith",
+    "replacement": "[NAME_REDACTED]",
+    "position": [
+      215,
+      227
+    ]
+  },
+  {
+    "rule": "person_name",
+    "original": "Jennifer Davis",
+    "replacement": "[NAME_REDACTED]",
+    "position": [
+      733,
+      747
+    ]
+  },
+  {
+    "rule": "person_name",
+    "original": "Mark Thompson",
+    "replacement": "[NAME_REDACTED]",
+    "position": [
+      788,
+      801
+    ]
+  },
+  {
+    "rule": "person_name",
+    "original": "Lisa Rodriguez",
+    "replacement": "[NAME_REDACTED]",
+    "position": [
+      842,
+      856
+    ]
+  }
+]

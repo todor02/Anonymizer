@@ -1,0 +1,32 @@
+Sample Document for Testing Anonymization
+
+Personal Information:
+Name: [NAME_REDACTED]
+Email: [EMAIL_REDACTED]
+Phone: [PHONE_REDACTED]
+Alt Phone: [PHONE_REDACTED]
+
+Address Information:
+[ADDRESS_REDACTED], Anytown, NY [ADDRESS_REDACTED], Springfield, IL [ZIP_REDACTED]
+
+Financial Information:
+SSN: [SSN_REDACTED]
+Credit Card: [CARD_REDACTED]
+Bank Account: [SSN_REDACTED]
+
+Technical Information:
+IP Address: [IP_REDACTED]
+Server IP: [IP_REDACTED]
+Email Server: mail.example.org
+
+Contact List:
+- [NAME_REDACTED] ([EMAIL_REDACTED]) - [PHONE_REDACTED]
+- [NAME_REDACTED] ([EMAIL_REDACTED]) - [PHONE_REDACTED]
+- [NAME_REDACTED] ([EMAIL_REDACTED]) - [PHONE_REDACTED]
+
+This document contains various types of personally identifiable information (PII) that should be anonymized for privacy protection.
+
+Additional test data:
+ZIP codes: [ZIP_REDACTED], [SSN_REDACTED]
+More emails: [EMAIL_REDACTED], admin@localhost
+More addresses: [ADDRESS_REDACTED], [ADDRESS_REDACTED]

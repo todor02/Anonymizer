@@ -1,0 +1,33 @@
+Sample Document for Testing Anonymization
+
+Personal Information:
+Name: John Smith
+Email: john.smith@company.com
+Phone: (555) 123-4567
+Alt Phone: 555-987-6543
+
+Address Information:
+123 Main Street, Anytown, NY 12345
+456 Oak Avenue, Springfield, IL 62701
+
+Financial Information:
+SSN: 123-45-6789
+Credit Card: 1234 5678 9012 3456
+Bank Account: 987654321
+
+Technical Information:
+IP Address: 192.168.1.100
+Server IP: 10.0.0.1
+Email Server: mail.example.org
+
+Contact List:
+- Jane Doe (jane.doe@email.com) - (312) 555-0123
+- Bob Johnson (bob@company.net) - 555.444.7890
+- Sarah Wilson (sarah.wilson@domain.org) - +1-555-246-8135
+
+This document contains various types of personally identifiable information (PII) that should be anonymized for privacy protection.
+
+Additional test data:
+ZIP codes: 90210, 10001-1234
+More emails: test@test.com, admin@localhost
+More addresses: 789 Pine Road, 321 Elm Drive

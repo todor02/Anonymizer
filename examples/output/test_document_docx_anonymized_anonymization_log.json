@@ -1,0 +1,380 @@
+[
+  {
+    "rule": "person_name",
+    "original": "AMANDA WILLIAMS",
+    "replacement": "[NAME_REDACTED]",
+    "position": [
+      0,
+      15
+    ]
+  },
+  {
+    "rule": "person_name",
+    "original": "Jessica Thompson",
+    "replacement": "[NAME_REDACTED]",
+    "position": [
+      6,
+      22
+    ]
+  },
+  {
+    "rule": "email",
+    "original": "jessica.thompson@marketing.com",
+    "replacement": "[EMAIL_REDACTED]",
+    "position": [
+      7,
+      37
+    ]
+  },
+  {
+    "rule": "phone",
+    "original": "(555) 234-5678",
+    "replacement": "[PHONE_REDACTED]",
+    "position": [
+      7,
+      21
+    ]
+  },
+  {
+    "rule": "phone",
+    "original": "555.876.5432",
+    "replacement": "[PHONE_REDACTED]",
+    "position": [
+      8,
+      20
+    ]
+  },
+  {
+    "rule": "phone",
+    "original": "(555) 111-2222",
+    "replacement": "[PHONE_REDACTED]",
+    "position": [
+      36,
+      50
+    ]
+  },
+  {
+    "rule": "person_name",
+    "original": "David Williams",
+    "replacement": "[NAME_REDACTED]",
+    "position": [
+      19,
+      33
+    ]
+  },
+  {
+    "rule": "address",
+    "original": "123 Maple Lane",
+    "replacement": "[ADDRESS_REDACTED]",
+    "position": [
+      17,
+      31
+    ]
+  },
+  {
+    "rule": "zip_code",
+    "original": "02101",
+    "replacement": "[ZIP_REDACTED]",
+    "position": [
+      48,
+      53
+    ]
+  },
+  {
+    "rule": "ssn",
+    "original": "02139-5678",
+    "replacement": "[SSN_REDACTED]",
+    "position": [
+      49,
+      59
+    ]
+  },
+  {
+    "rule": "address",
+    "original": "567 Cedar Court",
+    "replacement": "[ADDRESS_REDACTED]",
+    "position": [
+      18,
+      33
+    ]
+  },
+  {
+    "rule": "address",
+    "original": "890 Business Boulevard",
+    "replacement": "[ADDRESS_REDACTED]",
+    "position": [
+      14,
+      36
+    ]
+  },
+  {
+    "rule": "zip_code",
+    "original": "02102",
+    "replacement": "[ZIP_REDACTED]",
+    "position": [
+      45,
+      50
+    ]
+  },
+  {
+    "rule": "ssn",
+    "original": "456-78-9012",
+    "replacement": "[SSN_REDACTED]",
+    "position": [
+      24,
+      35
+    ]
+  },
+  {
+    "rule": "credit_card",
+    "original": "9876543210987654",
+    "replacement": "[CARD_REDACTED]",
+    "position": [
+      14,
+      30
+    ]
+  },
+  {
+    "rule": "credit_card",
+    "original": "5555 4444 3333 2222",
+    "replacement": "[CARD_REDACTED]",
+    "position": [
+      21,
+      40
+    ]
+  },
+  {
+    "rule": "salary",
+    "original": "$92,000",
+    "replacement": "[SALARY_REDACTED]",
+    "position": [
+      15,
+      22
+    ]
+  },
+  {
+    "rule": "phone",
+    "original": "(555) 789-0123",
+    "replacement": "[PHONE_REDACTED]",
+    "position": [
+      44,
+      58
+    ]
+  },
+  {
+    "rule": "email",
+    "original": "thomas.j@marketing.com",
+    "replacement": "[EMAIL_REDACTED]",
+    "position": [
+      18,
+      40
+    ]
+  },
+  {
+    "rule": "person_name",
+    "original": "Thomas Johnson",
+    "replacement": "[NAME_REDACTED]",
+    "position": [
+      2,
+      16
+    ]
+  },
+  {
+    "rule": "phone",
+    "original": "555-234-5678",
+    "replacement": "[PHONE_REDACTED]",
+    "position": [
+      46,
+      58
+    ]
+  },
+  {
+    "rule": "email",
+    "original": "rachel.green@marketing.com",
+    "replacement": "[EMAIL_REDACTED]",
+    "position": [
+      16,
+      42
+    ]
+  },
+  {
+    "rule": "person_name",
+    "original": "Rachel Green",
+    "replacement": "[NAME_REDACTED]",
+    "position": [
+      2,
+      14
+    ]
+  },
+  {
+    "rule": "phone",
+    "original": "(555) 345-6789",
+    "replacement": "[PHONE_REDACTED]",
+    "position": [
+      44,
+      58
+    ]
+  },
+  {
+    "rule": "email",
+    "original": "kevin.brown@marketing.com",
+    "replacement": "[EMAIL_REDACTED]",
+    "position": [
+      15,
+      40
+    ]
+  },
+  {
+    "rule": "person_name",
+    "original": "Kevin Brown",
+    "replacement": "[NAME_REDACTED]",
+    "position": [
+      2,
+      13
+    ]
+  },
+  {
+    "rule": "ip_address",
+    "original": "172.16.0.0",
+    "replacement": "[IP_REDACTED]",
+    "position": [
+      17,
+      27
+    ]
+  },
+  {
+    "rule": "ip_address",
+    "original": "172.16.0.10",
+    "replacement": "[IP_REDACTED]",
+    "position": [
+      16,
+      27
+    ]
+  },
+  {
+    "rule": "ip_address",
+    "original": "172.16.0.20",
+    "replacement": "[IP_REDACTED]",
+    "position": [
+      15,
+      26
+    ]
+  },
+  {
+    "rule": "ip_address",
+    "original": "203.0.113.1",
+    "replacement": "[IP_REDACTED]",
+    "position": [
+      13,
+      24
+    ]
+  },
+  {
+    "rule": "person_name",
+    "original": "Peter Parker",
+    "replacement": "[NAME_REDACTED]",
+    "position": [
+      0,
+      12
+    ]
+  },
+  {
+    "rule": "email",
+    "original": "peter.parker@corp.com",
+    "replacement": "[EMAIL_REDACTED]",
+    "position": [
+      0,
+      21
+    ]
+  },
+  {
+    "rule": "phone",
+    "original": "(555) 111-1111",
+    "replacement": "[PHONE_REDACTED]",
+    "position": [
+      0,
+      14
+    ]
+  },
+  {
+    "rule": "ssn",
+    "original": "123-45-6789",
+    "replacement": "[SSN_REDACTED]",
+    "position": [
+      0,
+      11
+    ]
+  },
+  {
+    "rule": "person_name",
+    "original": "Mary Watson",
+    "replacement": "[NAME_REDACTED]",
+    "position": [
+      0,
+      11
+    ]
+  },
+  {
+    "rule": "email",
+    "original": "mary.watson@corp.com",
+    "replacement": "[EMAIL_REDACTED]",
+    "position": [
+      0,
+      20
+    ]
+  },
+  {
+    "rule": "phone",
+    "original": "555-222-2222",
+    "replacement": "[PHONE_REDACTED]",
+    "position": [
+      0,
+      12
+    ]
+  },
+  {
+    "rule": "ssn",
+    "original": "987-65-4321",
+    "replacement": "[SSN_REDACTED]",
+    "position": [
+      0,
+      11
+    ]
+  },
+  {
+    "rule": "person_name",
+    "original": "John Connor",
+    "replacement": "[NAME_REDACTED]",
+    "position": [
+      0,
+      11
+    ]
+  },
+  {
+    "rule": "email",
+    "original": "john.connor@corp.com",
+    "replacement": "[EMAIL_REDACTED]",
+    "position": [
+      0,
+      20
+    ]
+  },
+  {
+    "rule": "phone",
+    "original": "(555) 333-3333",
+    "replacement": "[PHONE_REDACTED]",
+    "position": [
+      0,
+      14
+    ]
+  },
+  {
+    "rule": "ssn",
+    "original": "456-78-9012",
+    "replacement": "[SSN_REDACTED]",
+    "position": [
+      0,
+      11
+    ]
+  }
+]
